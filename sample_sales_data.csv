@@ -1,0 +1,31 @@
+order_id,date,customer_id,channel,category,units,unit_price,revenue,cost,status
+ORD-1001,2024-01-05,CUST-201,Direct,Electronics,2,250,500,320,Delivered
+ORD-1002,2024-01-08,CUST-202,Organic,Furniture,1,450,450,280,Delivered
+ORD-1003,2024-01-12,CUST-203,Facebook Ads,Accessories,5,30,150,80,Delivered
+ORD-1004,2024-01-15,CUST-204,Google Ads,Electronics,1,1200,1200,850,Delivered
+ORD-1005,2024-01-20,CUST-205,Email,Clothing,3,60,180,90,Delivered
+ORD-1006,2024-02-02,CUST-206,Direct,Electronics,1,800,800,500,Delivered
+ORD-1007,2024-02-07,CUST-207,Facebook Ads,Furniture,2,300,600,380,Delivered
+ORD-1008,2024-02-14,CUST-208,Google Ads,Accessories,4,45,180,95,Delivered
+ORD-1009,2024-02-18,CUST-209,Organic,Clothing,2,90,180,100,Delivered
+ORD-1010,2024-02-25,CUST-210,Email,Electronics,1,650,650,420,Delivered
+ORD-1011,2024-03-01,CUST-211,Google Ads,Furniture,1,900,900,600,Delivered
+ORD-1012,2024-03-05,CUST-212,Direct,Electronics,3,150,450,270,Delivered
+ORD-1013,2024-03-10,CUST-213,Facebook Ads,Clothing,4,70,280,140,Delivered
+ORD-1014,2024-03-15,CUST-214,Organic,Accessories,6,25,150,75,Delivered
+ORD-1015,2024-03-22,CUST-215,Google Ads,Electronics,1,1500,1500,1050,Delivered
+ORD-1016,2024-04-02,CUST-216,Email,Furniture,2,350,700,450,Delivered
+ORD-1017,2024-04-09,CUST-217,Facebook Ads,Electronics,1,750,750,480,Delivered
+ORD-1018,2024-04-16,CUST-218,Direct,Clothing,5,55,275,135,Delivered
+ORD-1019,2024-04-21,CUST-219,Google Ads,Accessories,3,60,180,90,Delivered
+ORD-1020,2024-04-28,CUST-220,Organic,Electronics,2,400,800,520,Delivered
+ORD-1021,2024-05-04,CUST-221,Direct,Furniture,1,850,850,560,Delivered
+ORD-1022,2024-05-11,CUST-222,Facebook Ads,Accessories,8,20,160,85,Delivered
+ORD-1023,2024-05-18,CUST-223,Google Ads,Electronics,1,1350,1350,920,Delivered
+ORD-1024,2024-05-25,CUST-224,Email,Clothing,2,110,220,110,Delivered
+ORD-1025,2024-06-02,CUST-225,Organic,Electronics,2,600,1200,800,Delivered
+ORD-1026,2024-06-09,CUST-226,Direct,Furniture,1,720,720,460,Delivered
+ORD-1027,2024-06-15,CUST-227,Facebook Ads,Clothing,3,80,240,120,Delivered
+ORD-1028,2024-06-22,CUST-228,Google Ads,Accessories,5,40,200,105,Delivered
+ORD-1029,2024-06-28,CUST-229,Email,Electronics,1,1100,1100,750,Delivered
+ORD-1030,2024-07-05,CUST-230,Direct,Furniture,2,420,840,540,Delivered
